@@ -2,43 +2,99 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Temukan pilihan alat dan aset AI untuk produktivitas, kreator, dan afiliasi.">
+    <meta name="theme-color" content="#111827">
     <title>Guna Daily Tool Picks | Aetheria Dynamics</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            color-scheme: dark;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: #111827;
+            color: #f9fafb;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            min-width: 320px;
+            min-height: 100vh;
+            margin: 0;
+            background: #111827;
+        }
+
+        header, footer { padding: 2rem 1.5rem; text-align: center; }
+        header h1 { margin: 0 0 .5rem; color: #facc15; font-size: clamp(1.75rem, 5vw, 2.25rem); }
+        header p, .description { color: #9ca3af; }
+
+        main {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+            gap: 1.5rem;
+            width: min(100% - 2rem, 56rem);
+            margin: 0 auto;
+        }
+
+        .product {
+            padding: 1.5rem;
+            border: 1px solid #374151;
+            border-radius: 1rem;
+            background: #1f2937;
+            transition: border-color .2s ease;
+        }
+
+        .product:hover, .product:focus-within { border-color: #eab308; }
+        .product h2 { margin: 0 0 .5rem; font-size: 1.25rem; }
+        .description { min-height: 2.5rem; margin: 0 0 1rem; font-size: .9rem; }
+        .price { margin: 0 0 1rem; color: #facc15; font-size: 1.5rem; font-weight: 700; }
+
+        .buy {
+            display: block;
+            padding: .75rem 1rem;
+            border-radius: .5rem;
+            background: #eab308;
+            color: #111827;
+            font-weight: 700;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        .buy:hover, .buy:focus-visible { background: #facc15; }
+        .buy:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+        footer { color: #6b7280; font-size: .875rem; }
+    </style>
 </head>
-<body class="bg-gray-900 text-white min-h-screen">
-    <nav class="p-6 text-center">
-        <h1 class="text-3xl font-bold text-yellow-400">Guna Daily Tool Picks</h1>
-        <p class="text-gray-400">Solusi AI Otonom untuk Produktivitas Anda</p>
-    </nav>
-    <main class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 p-6">
-        <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 hover:border-yellow-500 transition">
-            <h2 class="text-xl font-bold mb-2">AI Productivity Accelerator</h2>
-            <p class="text-gray-400 text-sm mb-4">50+ Prompt & Tools Automatisasi.</p>
-            <p class="text-2xl font-bold text-yellow-400 mb-4">$5.00</p>
-            <a href="https://paypal.me/indokoin/5" class="block bg-yellow-500 text-black text-center py-2 rounded-lg font-bold hover:bg-yellow-400">Beli Sekarang</a>
-        </div>
-        <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 hover:border-yellow-500 transition">
-            <h2 class="text-xl font-bold mb-2">TikTok Creative Suite</h2>
-            <p class="text-gray-400 text-sm mb-4">30+ Konsep Video Viral & Script Hook.</p>
-            <p class="text-2xl font-bold text-yellow-400 mb-4">$5.00</p>
-            <a href="https://paypal.me/indokoin/5" class="block bg-yellow-500 text-black text-center py-2 rounded-lg font-bold hover:bg-yellow-400">Beli Sekarang</a>
-        </div>
-        <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 hover:border-yellow-500 transition">
-            <h2 class="text-xl font-bold mb-2">AI Affiliate Starter Kit</h2>
-            <p class="text-gray-400 text-sm mb-4">15 Program Afiliasi Terverifikasi.</p>
-            <p class="text-2xl font-bold text-yellow-400 mb-4">$5.00</p>
-            <a href="https://paypal.me/indokoin/5" class="block bg-yellow-500 text-black text-center py-2 rounded-lg font-bold hover:bg-yellow-400">Beli Sekarang</a>
-        </div>
-        <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 hover:border-yellow-500 transition">
-            <h2 class="text-xl font-bold mb-2">The Ultimate AI Toolbox 2026</h2>
-            <p class="text-gray-400 text-sm mb-4">Kompilasi Aset AI Terlengkap.</p>
-            <p class="text-2xl font-bold text-yellow-400 mb-4">$5.00</p>
-            <a href="https://paypal.me/indokoin/5" class="block bg-yellow-500 text-black text-center py-2 rounded-lg font-bold hover:bg-yellow-400">Beli Sekarang</a>
-        </div>
+<body>
+    <header>
+        <h1>Guna Daily Tool Picks</h1>
+        <p>Solusi AI Otonom untuk Produktivitas Anda</p>
+    </header>
+    <main>
+        <article class="product">
+            <h2>AI Productivity Accelerator</h2>
+            <p class="description">50+ Prompt &amp; Tools Automatisasi.</p>
+            <p class="price">$5.00</p>
+            <a class="buy" href="https://paypal.me/indokoin/5">Beli Sekarang</a>
+        </article>
+        <article class="product">
+            <h2>TikTok Creative Suite</h2>
+            <p class="description">30+ Konsep Video Viral &amp; Script Hook.</p>
+            <p class="price">$5.00</p>
+            <a class="buy" href="https://paypal.me/indokoin/5">Beli Sekarang</a>
+        </article>
+        <article class="product">
+            <h2>AI Affiliate Starter Kit</h2>
+            <p class="description">15 Program Afiliasi Terverifikasi.</p>
+            <p class="price">$5.00</p>
+            <a class="buy" href="https://paypal.me/indokoin/5">Beli Sekarang</a>
+        </article>
+        <article class="product">
+            <h2>The Ultimate AI Toolbox 2026</h2>
+            <p class="description">Kompilasi Aset AI Terlengkap.</p>
+            <p class="price">$5.00</p>
+            <a class="buy" href="https://paypal.me/indokoin/5">Beli Sekarang</a>
+        </article>
     </main>
-    <footer class="text-center p-10 text-gray-500 text-sm">
-        &copy; 2026 Aetheria Dynamics. All rights reserved.
-    </footer>
+    <footer>&copy; 2026 Aetheria Dynamics. All rights reserved.</footer>
 </body>
 </html>
